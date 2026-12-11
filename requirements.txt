@@ -1,0 +1,9 @@
+google-adk
+litellm
+faiss-cpu
+sentence-transformers
+rank-bm25
+gradio
+nest-asyncio
+numpy
+pandas
