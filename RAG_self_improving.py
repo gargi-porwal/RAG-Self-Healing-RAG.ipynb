@@ -1,6 +1,6 @@
 
 # ============================================================
-# RAG DOCTOR
+# RAG Self Improving
 # Self-Healing Multi-Agent RAG System
 # Google ADK + DeepSeek + FAISS + Gradio
 # ============================================================
